@@ -50,28 +50,94 @@ Building scalable and modern web applications with React.js, Next.js, Node.js, a
 </div>
 
 ---
+# 🚀 Featured Projects
 
-# Featured Projects
+<div align="center">
 
-### Clinic OS
+<table>
 
-Healthcare management platform with RBAC, JWT authentication, appointment management, and role-based dashboards.
+<tr>
+<td width="50%" valign="top">
 
-### PitchCraft
+## 🏥 Clinic OS  
+### Healthcare Management Platform
 
-AI-powered startup pitch generator using Gemini API and Supabase.
+✔ Secure JWT Authentication  
+✔ Role-Based Access Control (RBAC)  
+✔ Appointment & Patient Management  
+✔ REST API Architecture  
+✔ Admin Dashboard Workflows  
 
-### MERN E-Commerce
+⚡ **Tech Stack**  
+React.js • Node.js • Express.js • MongoDB
 
-Full-stack eCommerce platform with authentication, product management, and admin workflows.
+</td>
 
-### RZ Collection
+<td width="50%" valign="top">
 
-Modern Next.js eCommerce application with SSR and responsive UI.
+## 🚀 PitchCraft  
+### AI Startup Pitch Generator
+
+✔ AI-powered pitch generation  
+✔ Gemini API Integration  
+✔ Real-time workflow handling  
+✔ Structured startup idea generation  
+✔ Modern responsive UI  
+
+⚡ **Tech Stack**  
+React.js • Gemini API • Supabase • Tailwind CSS
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+## 🛒 MERN E-Commerce  
+### Full Stack eCommerce Platform
+
+✔ JWT-based Authentication  
+✔ Product & Order Management  
+✔ Protected Admin Dashboard  
+✔ RESTful API Integration  
+✔ Scalable Backend Architecture  
+
+⚡ **Tech Stack**  
+MongoDB • Express.js • React.js • Node.js
+
+</td>
+
+<td width="50%" valign="top">
+
+## 🛍️ RZ Collection  
+### Next.js eCommerce Application
+
+✔ Server-Side Rendering (SSR)  
+✔ Optimized Frontend Performance  
+✔ Responsive User Experience  
+✔ Modern Component Architecture  
+✔ Scalable UI Structure  
+
+⚡ **Tech Stack**  
+Next.js • TypeScript • Tailwind CSS
+
+</td>
+</tr>
+
+</table>
+
+</div>
 
 ---
 
-# GitHub Stats
+# 📊 GitHub Stats
+
+
+
+
+
+
+
 
 <div align="center">
 
@@ -83,7 +149,7 @@ Modern Next.js eCommerce application with SSR and responsive UI.
 
 ---
 
-# Contribution Activity
+# 📈 Contribution Activity
 
 <div align="center">
 
