@@ -1,10 +1,17 @@
+
+
+
 <div align="center">
 
 # Owais Raza
 
-###  MERN Stack Developer
+### Software Developer
+#### MERN · FULL-Stack · React Native · Cross-Platform
 
-Building scalable and modern web applications with React.js, Next.js, Node.js, and MongoDB.
+Building practical software with a focus on **reliable systems, clean implementation, and real-world problem solving.**
+
+<br/>
+
 
 <p align="center">
   <a href="https://www.linkedin.com/in/owais-raza-dev">
@@ -24,135 +31,175 @@ Building scalable and modern web applications with React.js, Next.js, Node.js, a
   </a>
 </p>
 
-<br/>
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=3B82F6&center=true&vCenter=true&width=700&lines=Full+Stack+MERN+Developer;React.js+%7C+Next.js+%7C+Node.js;Building+Modern+Web+Applications;Always+Learning+New+Technologies" />
 
 </div>
 
 ---
 
-# About Me
+## About
 
-* Full Stack MERN Developer focused on scalable applications
-* Currently working as a MERN x AI Intern
-* Working with monorepo workflows and shared SDK integrations
-* Exploring real-time communication systems and modern architectures
+I’m a Software Developer focused on building **full-stack, mobile, and cross-platform applications**.
+
+Recently completed my **MERN Stack & Agentic AI internship at Coderatory**, where I contributed to **MediaStream Relay**, a cross-platform real-time media and SDK project.
+
+My work involved **React Native, WebRTC, SDK integration, and platform-specific debugging across Web and Mobile**. I enjoy working beyond the UI — understanding systems, integrating components, solving technical issues, and turning requirements into reliable software.
 
 ---
 
-# Tech Stack
+## Technology
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=react,nextjs,js,ts,nodejs,express,mongodb,tailwind,redux,docker,git,github,postman,vscode,vercel" />
+<img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,reactnative,nodejs,express,mongodb,supabase,tailwind,git,github,postman,docker" />
+
+<br/><br/>
+
+<code>WebRTC</code>
+<code>REST APIs</code>
+<code>JWT</code>
+<code>RBAC</code>
+<code>SDK Integration</code>
+<code>Cross-Platform Development</code>
 
 </div>
 
 ---
-# 🚀 Featured Projects
 
-<div align="center">
+## Selected Work
 
 <table>
-
 <tr>
+
 <td width="50%" valign="top">
 
-## 🏥 Clinic OS  
-### Healthcare Management Platform
+### 🏥 Clinic OS
 
-✔ Secure JWT Authentication  
-✔ Role-Based Access Control (RBAC)  
-✔ Appointment & Patient Management  
-✔ REST API Architecture  
-✔ Admin Dashboard Workflows  
+**Healthcare Management Platform**
 
-⚡ **Tech Stack**  
-React.js • Node.js • Express.js • MongoDB
+A full-stack healthcare system designed around Admin, Doctor, Receptionist, and Patient workflows.
+
+**Core Features**
+- JWT authentication
+- Role-based access control
+- Appointment & patient management
+- Secure REST APIs
+- Role-based dashboards
+
+**Stack**
+
+`React.js` `Node.js` `Express.js` `MongoDB`
 
 </td>
 
 <td width="50%" valign="top">
 
-## 🚀 PitchCraft  
-### AI Startup Pitch Generator
+### 🛒 Elegance Luxury
 
-✔ AI-powered pitch generation  
-✔ Gemini API Integration  
-✔ Real-time workflow handling  
-✔ Structured startup idea generation  
-✔ Modern responsive UI  
+**Full-Stack E-Commerce**
 
-⚡ **Tech Stack**  
-React.js • Gemini API • Supabase • Tailwind CSS
+A MERN e-commerce platform focused on authentication, authorization, and role-based product management.
+
+**Core Features**
+- JWT authentication
+- RBAC
+- Protected routes
+- Dynamic product listings
+- Role-based management
+
+**Stack**
+
+`React.js` `Express.js` `MongoDB`
+
+<br/>
+
+<a href="https://github.com/owaisraza72/Elegance_Luxury">View Repository →</a>
 
 </td>
+
 </tr>
 
 <tr>
+
 <td width="50%" valign="top">
 
-## 🛒 MERN E-Commerce  
-### Full Stack eCommerce Platform
+### 🚀 PitchCraft
 
-✔ JWT-based Authentication  
-✔ Product & Order Management  
-✔ Protected Admin Dashboard  
-✔ RESTful API Integration  
-✔ Scalable Backend Architecture  
+**AI Startup Pitch Generator**
 
-⚡ **Tech Stack**  
-MongoDB • Express.js • React.js • Node.js
+Built during a **6-hour hackathon** to generate structured startup pitches through an AI-powered workflow.
+
+**Focus**
+- Gemini API
+- AI-assisted generation
+- Dynamic UI
+- API integration
+
+**Stack**
+
+`React.js` `Gemini API` `Supabase`
 
 </td>
 
 <td width="50%" valign="top">
 
-## 🛍️ RZ Collection  
-### Next.js eCommerce Application
+### 🛍️ RZ Collection
 
-✔ Server-Side Rendering (SSR)  
-✔ Optimized Frontend Performance  
-✔ Responsive User Experience  
-✔ Modern Component Architecture  
-✔ Scalable UI Structure  
+**Next.js E-Commerce**
 
-⚡ **Tech Stack**  
-Next.js • TypeScript • Tailwind CSS
+A modern e-commerce application focused on responsive UI and scalable frontend structure.
+
+**Focus**
+- Server-side rendering
+- Optimized routing
+- Responsive UI
+- Component architecture
+
+**Stack**
+
+`Next.js` `TypeScript` `Tailwind CSS`
 
 </td>
+
 </tr>
-
 </table>
 
+---
+
+## Industry Experience
+
+### Coderatory
+
+**MERN Stack & Agentic AI Intern · May 2026 – Aug 2026**
+
+Contributed to **MediaStream Relay**, a cross-platform real-time media and SDK project, with hands-on work in **React Native, WebRTC, and SDK integration**.
+
+Worked through **platform-specific media, signaling, transport, and cross-platform issues** across Web and Mobile.
+
+---
+
+## Engineering Focus
+
+<div align="center">
+
+**Software Engineering**  
+System Integration · Real-Time Systems · Cross-Platform Development · API Design · Reliable Applications
+
 </div>
 
 ---
 
-# 📊 GitHub Stats
-
-
-
-
-
-
-
 
 <div align="center">
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=owaisraza72&show_icons=true&theme=tokyonight&hide_border=true" />
+<a href="https://www.linkedin.com/in/owais-raza-dev">LinkedIn</a>
+&nbsp; · &nbsp;
+<a href="https://owaisrazax.dev/">Portfolio</a>
+&nbsp; · &nbsp;
+<a href="mailto:owaisrazax.dev@gmail.com">Email</a>
 
-<img width="48%" src="https://github-readme-streak-stats.herokuapp.com/?user=owaisraza72&theme=tokyonight&hide_border=true" />
+<br/><br/>
 
-</div>
+<sub>Build • Learn • Improve</sub>
 
----
-
-# 📈 Contribution Activity
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=owaisraza72&theme=tokyo-night&hide_border=true" />
-
-</div>
+</div> yr y doneh bs ui ux proper smooth bnao or topicons lindin or jo bhi h professional wala use kro 
